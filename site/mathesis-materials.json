@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "alm2024-factorial-product-uniqueness",
-  "version": 3,
-  "repository_url": "https://github.com/mathesis-papers/alm2024-factorial-product-uniqueness",
-  "site_url": "https://papers.trureturing.org/alm2024-factorial-product-uniqueness/",
   "doi": "10.5281/zenodo.24410081",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/alm2024-factorial-product-uniqueness",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/alm2024-factorial-product-uniqueness/",
   "slides": [],
-  "visualizations": []
+  "version": 3,
+  "visualizations": [],
+  "work": "alm2024-factorial-product-uniqueness"
 }
